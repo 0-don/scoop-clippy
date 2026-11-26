@@ -1,16 +1,16 @@
 {
-  "version": "1.7.15",
+  "version": "1.7.16",
   "description": "Clipboard Manager built with Rust & Typescript",
   "homepage": "https://github.com/0-don/clippy",
   "license": "MIT",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/0-don/clippy/releases/download/v1.7.15/clippy_1.7.15_x64-setup.exe",
-      "hash": "c4dff1eb2187bc61ac201bd04c755d839a32437602f5d2429c0f4db0ff74be3b"
+      "url": "https://github.com/0-don/clippy/releases/download/v1.7.16/clippy_1.7.16_x64-setup.exe",
+      "hash": "9346c8045ff77d7a3fa65f633958e856ee45478b030e84aa50c25ecd764dfa2a"
     }
   },
   "installer": {
-    "script": "Start-Process \"$dir\\clippy_1.7.15_x64-setup.exe\" -ArgumentList '/S' -Wait"
+    "script": "Start-Process \"$dir\\clippy_1.7.16_x64-setup.exe\" -ArgumentList '/S' -Wait"
   },
   "uninstaller": {
     "script": "Start-Process \"$env:LOCALAPPDATA\\clippy\\uninstall.exe\" -ArgumentList '/S' -Wait"
