@@ -6,7 +6,7 @@
   "architecture": {
     "64bit": {
       "url": "https://github.com/0-don/clippy/releases/download/v1.7.21/clippy_1.7.21_x64-setup.exe",
-      "hash": "b0b3163e0b301a3b7c285dcd03a8fbfd2d68969b2ee5ae5be3317dff926aaaeb"
+      "hash": "ecc58ac516c8a31203d7fdd480410a66caf62701d7431e5b2be4e5a44f7b91c6"
     }
   },
   "installer": {
